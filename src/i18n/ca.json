@@ -1,0 +1,210 @@
+{
+  "lang": "ca",
+  "locale": "ca_ES",
+  "ogLocale": "ca_ES",
+  "pathPrefix": "./",
+  "countryName": "Espanya",
+  "brand_sub": "Taller · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "El taller",
+    "s2": "Què fem",
+    "s3": "Com treballem",
+    "s4": "Garanties",
+    "s5": "Opinions",
+    "contact": "Contacte",
+    "skip": "Ves al contingut principal",
+    "label": "Navegació principal"
+  },
+  "hero": {
+    "eyebrow": "Avinguda d'Eduard Toldrà, 79 · Barcelona",
+    "title": "VILANOVA CAR, taller a Vilanova",
+    "subtitle": "VILANOVA CAR és taller a Avinguda d'Eduard Toldrà, 79, a Barcelona. Atenció directa, sense intermediaris.",
+    "ctaPrimary": "Trucar al taller",
+    "ctaSecondary": "Com arribar-hi",
+    "fact1": "Taller a Barcelona",
+    "fact2": "Atenció directa",
+    "fact3": "Telèfon de contacte",
+    "viewOnGoogle": "Veure la fitxa a Google",
+    "photoAlt": "Interior de taller VILANOVA CAR",
+    "photoCredit": "Foto"
+  },
+  "about": {
+    "eyebrow": "La botiga",
+    "title": "Un taller que explica què té el cotxe",
+    "lead": "Mecànica general i reparacions, amb el pressupost dit abans de començar i una explicació que s'entén.",
+    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
+    "body2": "Els clients en destaquen el tracte i la claredat. VILANOVA CAR treballa a Barcelona i a la comarca del Garraf.",
+    "fact1Label": "On som",
+    "fact1Value": "Avinguda d'Eduard Toldrà",
+    "fact2Label": "Servei",
+    "fact2Value": "A Vilanova i la comarca",
+    "fact3Label": "Contacte",
+    "fact3Value": "Directe",
+    "fact4Label": "Feina",
+    "fact4Value": "Amb pressupost previ"
+  },
+  "features": {
+    "eyebrow": "Què fem",
+    "title": "Què s'hi fa",
+    "lead": "Aquests són els serveis habituals. Si el que necessites no hi és, pregunta-ho.",
+    "items": {
+      "p1": {
+        "title": "Manteniment",
+        "text": "Oli, filtres, frens i revisions segons el quilometratge."
+      },
+      "p2": {
+        "title": "Diagnosi",
+        "text": "Lectura de centraleta per trobar què falla de veritat."
+      },
+      "p3": {
+        "title": "Frens i suspensió",
+        "text": "Pastilles, discs i amortidors, amb el desgast comprovat."
+      },
+      "p4": {
+        "title": "Distribució",
+        "text": "Corretja o cadena, abans que es converteixi en avaria greu."
+      },
+      "p5": {
+        "title": "Pre-ITV",
+        "text": "Revisió prèvia per no haver de tornar després de la inspecció."
+      },
+      "p6": {
+        "title": "Avaries",
+        "text": "Localitzar el problema i dir què cal abans de tocar res."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "Com treballem",
+    "title": "Quatre passos, cap sorpresa",
+    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "note": "Si és urgent, digues-ho en trucar: es pot prioritzar.",
+    "items": {
+      "s1": {
+        "title": "Expliques què passa",
+        "text": "Es diu què falla i des de quan."
+      },
+      "s2": {
+        "title": "Es mira",
+        "text": "Es revisa i es diu què necessita, amb el cost."
+      },
+      "s3": {
+        "title": "Es fa la feina",
+        "text": "Amb l'aprovació prèvia i el temps acordat."
+      },
+      "s4": {
+        "title": "Es comprova",
+        "text": "Es prova abans de donar-ho per acabat."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Per què triar-nos",
+    "title": "El criteri és el servei",
+    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "note": "Si el cotxe fa un soroll estrany, no esperis que es converteixi en una reparació gran.",
+    "chip1": "Atenció directa",
+    "chip2": "Pressupost clar",
+    "chip3": "Feina acabada",
+    "chip4": "Seguiment"
+  },
+  "reviews": {
+    "eyebrow": "Opinions",
+    "title": "El que diuen els clients",
+    "lead": "Opinions publicades a la fitxa de Google de la botiga, reproduïdes tal com les van escriure.",
+    "starsLabel": "{n} de 5 estrelles",
+    "reviewsWord": "opinions",
+    "onGoogle": "a Google",
+    "readAll": "Llegir totes les opinions",
+    "items": {
+      "r1": {
+        "text": "You don't always find what you're looking for when you need it.",
+        "author": "Honrado Compte",
+        "meta": "a month ago",
+        "stars": "5"
+      },
+      "r2": {
+        "text": "I don't know why they aren't working as mechanics in Formula One; they're by far the best. My cars are in perfect condition thanks to them.",
+        "author": "Jaime Salvador",
+        "meta": "6 months ago",
+        "stars": "5"
+      },
+      "r3": {
+        "text": "Un lloc de confiança, recomanable.",
+        "author": "Client de Google",
+        "meta": "Fa un any",
+        "stars": "5"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacte",
+    "title": "Trucar o demanar visita",
+    "lead": "Per a una avaria, el telèfon és el més ràpid. Per a una feina planificada, es pot demanar hora.",
+    "addressLabel": "Adreça",
+    "phoneNote": "Trucada directa al taller.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Fitxa a Google",
+    "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
+    "mapLoad": "Carregar el mapa",
+    "mapTitle": "Mapa amb la ubicació del taller",
+    "ctaCall": "Trucar a la botiga",
+    "ctaDirections": "Indicacions",
+    "whatsappCta": "Escriure per WhatsApp"
+  },
+  "footer": {
+    "tagline": "Taller a Avinguda d'Eduard Toldrà, 79, Barcelona.",
+    "navTitle": "Seccions",
+    "contactTitle": "Contacte",
+    "legalTitle": "Informació",
+    "siteLink": "Fitxa a Google",
+    "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
+  },
+  "meta": {
+    "title": "VILANOVA CAR · VILANOVA CAR, taller a Vilanova · Barcelona",
+    "description": "Taller a Avinguda d'Eduard Toldrà, 79, Barcelona. VILANOVA CAR, amb atenció directa i telèfon de contacte.",
+    "ogAlt": "VILANOVA CAR, taller a Barcelona"
+  },
+  "brand": {
+    "sub": "Taller · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Galetes",
+    "accept": "Acceptar",
+    "reject": "Només essencials",
+    "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
+  },
+  "a11y": {
+    "langSwitch": "Canvi d'idioma",
+    "menuToggle": "Obre el menú"
+  },
+  "offer": {
+    "kicker": "L'hem feta per al teu negoci",
+    "title": "Només has de decidir si la vols.",
+    "lead": "",
+    "priceWasLabel": "Fer-la des de zero",
+    "priceWas": "800 – 1.800 € + manteniment",
+    "priceNowLabel": "Amb nosaltres",
+    "priceNow": "120 €",
+    "priceNowNote": "l'any + IVA",
+    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "features": [
+      "Tres idiomes: català, castellà i anglès",
+      "Preparada per a Google i per als assistents d'IA",
+      "Les teves opinions reals de Google, ja incloses",
+      "Feta per al mòbil, la tauleta i l'ordinador"
+    ],
+    "until": "En línia fins al",
+    "days": "Queden {n} dies",
+    "cta": "Me la quedo",
+    "ctaPhone": "Truca i queda-te-la",
+    "ctaMail": "Escriu-nos i queda-te-la",
+    "contact": "Parla amb algú de l'equip",
+    "call": "Truca'ns",
+    "close": "Tanca",
+    "pill": "Què passa amb aquesta web?",
+    "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
+    "termsLabel": "Condicions",
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  }
+}
