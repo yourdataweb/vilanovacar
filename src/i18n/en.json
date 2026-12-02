@@ -1,212 +1,211 @@
 {
- "lang": "en",
- "locale": "en_GB",
- "ogLocale": "en_GB",
- "pathPrefix": "../",
- "countryName": "Spain",
- "brand_sub": "Taller · Vilanova i la Geltrú",
- "nav": {
-  "s1": "The workshop",
-  "s2": "What we do",
-  "s3": "How we work",
-  "s4": "Guarantees",
-  "s5": "Reviews",
-  "contact": "Contact",
-  "skip": "Skip to main content",
-  "label": "Main navigation"
- },
- "hero": {
-  "eyebrow": "Avinguda d'Eduard Toldrà, 79 · Barcelona",
-  "title": "VILANOVA CAR, taller a Vilanova",
-  "subtitle": "VILANOVA CAR és taller a Avinguda d'Eduard Toldrà, 79, a Barcelona. Atenció directa, sense intermediaris.",
-  "ctaPrimary": "Call the workshop",
-  "ctaSecondary": "Get directions",
-  "fact1": "Taller a Barcelona",
-  "fact2": "Atenció directa",
-  "fact3": "Telèfon de contacte",
-  "viewOnGoogle": "See the Google listing",
-  "photoAlt": "Interior de taller VILANOVA CAR",
-  "photoCredit": "Photo"
- },
- "about": {
-  "eyebrow": "The shop",
-  "title": "A workshop that explains what is wrong",
-  "lead": "General mechanics and repairs, with the quote given before work starts and an explanation that makes sense.",
-  "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
-  "body2": "Els clients en destaquen el tracte i la claredat. VILANOVA CAR treballa a Barcelona i a la comarca del Garraf.",
-  "fact1Label": "On som",
-  "fact1Value": "Avinguda d'Eduard Toldrà",
-  "fact2Label": "Servei",
-  "fact2Value": "A Vilanova i la comarca",
-  "fact3Label": "Contacte",
-  "fact3Value": "Directe",
-  "fact4Label": "Feina",
-  "fact4Value": "Amb pressupost previ"
- },
- "features": {
-  "eyebrow": "What we do",
-  "title": "What we do",
-  "lead": "These are the usual services. If yours is not here, ask.",
-  "items": {
-   "p1": {
-    "title": "Servicing",
-    "text": "Oil, filters, brakes and checks at the right mileage."
-   },
-   "p2": {
-    "title": "Diagnostics",
-    "text": "Reading the ECU to find what is actually wrong."
-   },
-   "p3": {
-    "title": "Brakes and suspension",
-    "text": "Pads, discs and dampers, with wear measured."
-   },
-   "p4": {
-    "title": "Timing belt",
-    "text": "Belt or chain, before it becomes a serious failure."
-   },
-   "p5": {
-    "title": "Pre-MOT",
-    "text": "A check beforehand so you do not have to come back after the test."
-   },
-   "p6": {
-    "title": "Faults",
-    "text": "Finding the problem and saying what it needs before touching anything."
-   }
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "brand_sub": "Taller · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "The workshop",
+    "s2": "What we do",
+    "s3": "How we work",
+    "s4": "Guarantees",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Avinguda d'Eduard Toldrà, 79 · Barcelona",
+    "title": "VILANOVA CAR, taller a Vilanova",
+    "subtitle": "VILANOVA CAR és taller a Avinguda d'Eduard Toldrà, 79, a Barcelona. Atenció directa, sense intermediaris.",
+    "ctaPrimary": "Call the workshop",
+    "ctaSecondary": "Get directions",
+    "fact1": "Taller a Barcelona",
+    "fact2": "Atenció directa",
+    "fact3": "Telèfon de contacte",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Interior de taller VILANOVA CAR",
+    "photoCredit": "Photo"
+  },
+  "about": {
+    "eyebrow": "The shop",
+    "title": "A workshop that explains what is wrong",
+    "lead": "General mechanics and repairs, with the quote given before work starts and an explanation that makes sense.",
+    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
+    "body2": "Els clients en destaquen el tracte i la claredat. VILANOVA CAR treballa a Barcelona i a la comarca del Garraf.",
+    "fact1Label": "On som",
+    "fact1Value": "Avinguda d'Eduard Toldrà",
+    "fact2Label": "Servei",
+    "fact2Value": "A Vilanova i la comarca",
+    "fact3Label": "Contacte",
+    "fact3Value": "Directe",
+    "fact4Label": "Feina",
+    "fact4Value": "Amb pressupost previ"
+  },
+  "features": {
+    "eyebrow": "What we do",
+    "title": "What we do",
+    "lead": "These are the usual services. If yours is not here, ask.",
+    "items": {
+      "p1": {
+        "title": "Servicing",
+        "text": "Oil, filters, brakes and checks at the right mileage."
+      },
+      "p2": {
+        "title": "Diagnostics",
+        "text": "Reading the ECU to find what is actually wrong."
+      },
+      "p3": {
+        "title": "Brakes and suspension",
+        "text": "Pads, discs and dampers, with wear measured."
+      },
+      "p4": {
+        "title": "Timing belt",
+        "text": "Belt or chain, before it becomes a serious failure."
+      },
+      "p5": {
+        "title": "Pre-MOT",
+        "text": "A check beforehand so you do not have to come back after the test."
+      },
+      "p6": {
+        "title": "Faults",
+        "text": "Finding the problem and saying what it needs before touching anything."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "How we work",
+    "title": "Four steps, no surprises",
+    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "note": "If it is urgent, say so when you call: it can be prioritised.",
+    "items": {
+      "s1": {
+        "title": "You explain the fault",
+        "text": "What is wrong and since when."
+      },
+      "s2": {
+        "title": "We look",
+        "text": "It is checked and you are told what it needs, with the cost."
+      },
+      "s3": {
+        "title": "The work is done",
+        "text": "With your approval first and the agreed time."
+      },
+      "s4": {
+        "title": "We check it",
+        "text": "Tested before it is handed back."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Why us",
+    "title": "El criteri és el servei",
+    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "note": "If the car is making an odd noise, do not wait for it to become a big repair.",
+    "chip1": "Atenció directa",
+    "chip2": "Pressupost clar",
+    "chip3": "Feina acabada",
+    "chip4": "Seguiment"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "r1": {
+        "text": "You don't always find what you're looking for when you need it.",
+        "author": "Honrado Compte",
+        "meta": "a month ago",
+        "stars": "5"
+      },
+      "r2": {
+        "text": "I don't know why they aren't working as mechanics in Formula One; they're by far the best. My cars are in perfect condition thanks to them.",
+        "author": "Jaime Salvador",
+        "meta": "6 months ago",
+        "stars": "5"
+      },
+      "r3": {
+        "text": "Un lloc de confiança, recomanable.",
+        "author": "Client de Google",
+        "meta": "Fa un any",
+        "stars": "5"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Call or book a visit",
+    "lead": "For a breakdown, the phone is fastest. For planned work, a time can be booked.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the workshop.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the workshop location",
+    "ctaCall": "Call the shop",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Taller a Avinguda d'Eduard Toldrà, 79, Barcelona.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "meta": {
+    "title": "VILANOVA CAR · VILANOVA CAR, taller a Vilanova · Barcelona",
+    "description": "Taller a Avinguda d'Eduard Toldrà, 79, Barcelona. VILANOVA CAR, amb atenció directa i telèfon de contacte.",
+    "ogAlt": "VILANOVA CAR, taller a Barcelona"
+  },
+  "brand": {
+    "sub": "Taller · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "Made to measure for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "",
+    "features": [
+      "Subdomain and hosting included",
+      "In Catalan, Spanish and English",
+      "Designed for mobile, tablet and desktop",
+      "With a selection of your customers' best Google reviews"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "{terms}",
+    "termsLabel": "Terms",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Your website for"
   }
- },
- "menu": {
-  "eyebrow": "How we work",
-  "title": "Four steps, no surprises",
-  "lead": "Trucar, explicar què cal i acordar quan es fa.",
-  "note": "If it is urgent, say so when you call: it can be prioritised.",
-  "items": {
-   "s1": {
-    "title": "You explain the fault",
-    "text": "What is wrong and since when."
-   },
-   "s2": {
-    "title": "We look",
-    "text": "It is checked and you are told what it needs, with the cost."
-   },
-   "s3": {
-    "title": "The work is done",
-    "text": "With your approval first and the agreed time."
-   },
-   "s4": {
-    "title": "We check it",
-    "text": "Tested before it is handed back."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Why us",
-  "title": "El criteri és el servei",
-  "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
-  "note": "If the car is making an odd noise, do not wait for it to become a big repair.",
-  "chip1": "Atenció directa",
-  "chip2": "Pressupost clar",
-  "chip3": "Feina acabada",
-  "chip4": "Seguiment"
- },
- "reviews": {
-  "eyebrow": "Reviews",
-  "title": "What customers say",
-  "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
-  "starsLabel": "{n} out of 5 stars",
-  "reviewsWord": "reviews",
-  "onGoogle": "on Google",
-  "readAll": "Read all reviews",
-  "items": {
-   "r1": {
-    "text": "You don't always find what you're looking for when you need it.",
-    "author": "Honrado Compte",
-    "meta": "a month ago",
-    "stars": "5"
-   },
-   "r2": {
-    "text": "I don't know why they aren't working as mechanics in Formula One; they're by far the best. My cars are in perfect condition thanks to them.",
-    "author": "Jaime Salvador",
-    "meta": "6 months ago",
-    "stars": "5"
-   },
-   "r3": {
-    "text": "Un lloc de confiança, recomanable.",
-    "author": "Client de Google",
-    "meta": "Fa un any",
-    "stars": "5"
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contact",
-  "title": "Call or book a visit",
-  "lead": "For a breakdown, the phone is fastest. For planned work, a time can be booked.",
-  "addressLabel": "Address",
-  "phoneNote": "Direct line to the workshop.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Google listing",
-  "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
-  "mapLoad": "Load the map",
-  "mapTitle": "Map showing the workshop location",
-  "ctaCall": "Call the shop",
-  "ctaDirections": "Directions",
-  "whatsappCta": "Message on WhatsApp"
- },
- "footer": {
-  "tagline": "Taller a Avinguda d'Eduard Toldrà, 79, Barcelona.",
-  "navTitle": "Sections",
-  "contactTitle": "Contact",
-  "legalTitle": "Information",
-  "siteLink": "Google listing",
-  "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
- },
- "meta": {
-  "title": "VILANOVA CAR · VILANOVA CAR, taller a Vilanova · Barcelona",
-  "description": "Taller a Avinguda d'Eduard Toldrà, 79, Barcelona. VILANOVA CAR, amb atenció directa i telèfon de contacte.",
-  "ogAlt": "VILANOVA CAR, taller a Barcelona"
- },
- "brand": {
-  "sub": "Taller · Vilanova i la Geltrú"
- },
- "cookies": {
-  "policy": "Cookies",
-  "accept": "Accept",
-  "reject": "Essentials only",
-  "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
- },
- "a11y": {
-  "langSwitch": "Language switch",
-  "menuToggle": "Open the menu"
- },
- "offer": {
-  "kicker": "Made to measure for your business",
-  "title": "You only have to decide whether you want it.",
-  "lead": "",
-  "priceWasLabel": "Building it from scratch",
-  "priceWas": "€800 – 1,800 + maintenance",
-  "priceNowLabel": "With us",
-  "priceNow": "€120",
-  "priceNowNote": "a year + VAT",
-  "priceEquiv": "That is €10 a month, all included.",
-  "features": [
-   "Your address, phone and opening hours, exactly as they are",
-   "Your real Google reviews, nothing invented",
-   "In Catalan, Spanish and English",
-   "Subdomain and hosting included",
-   "Designed for mobile, tablet and desktop"
-  ],
-  "until": "Online until",
-  "days": "{n} days left",
-  "cta": "I'll take it",
-  "ctaPhone": "Call and keep it",
-  "ctaMail": "Write and keep it",
-  "contact": "Talk to someone on the team",
-  "call": "Call us",
-  "close": "Close",
-  "pill": "What is this website?",
-  "foot": "{terms}",
-  "termsLabel": "Terms",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Your website for"
- }
 }
