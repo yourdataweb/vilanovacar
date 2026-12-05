@@ -18,7 +18,7 @@
   "hero": {
     "eyebrow": "Avinguda d'Eduard Toldrà, 79 · Barcelona",
     "title": "VILANOVA CAR, taller a Vilanova",
-    "subtitle": "VILANOVA CAR és taller a Avinguda d'Eduard Toldrà, 79, a Barcelona. Atenció directa, sense intermediaris.",
+    "subtitle": "VILANOVA CAR és taller a Avinguda d'Eduard Toldrà, 79, , a Barcelona. Atenció directa, sense intermediaris.",
     "ctaPrimary": "Trucar al taller",
     "ctaSecondary": "Com arribar-hi",
     "fact1": "Taller a Barcelona",
@@ -154,7 +154,7 @@
     "whatsappCta": "Escriure per WhatsApp"
   },
   "footer": {
-    "tagline": "Taller a Avinguda d'Eduard Toldrà, 79, Barcelona.",
+    "tagline": "Taller a Avinguda d'Eduard Toldrà, 79, , Barcelona.",
     "navTitle": "Seccions",
     "contactTitle": "Contacte",
     "legalTitle": "Informació",
@@ -163,7 +163,7 @@
   },
   "meta": {
     "title": "VILANOVA CAR · VILANOVA CAR, taller a Vilanova · Barcelona",
-    "description": "Taller a Avinguda d'Eduard Toldrà, 79, Barcelona. VILANOVA CAR, amb atenció directa i telèfon de contacte.",
+    "description": "Taller a Avinguda d'Eduard Toldrà, 79, , Barcelona. VILANOVA CAR, amb atenció directa i telèfon de contacte.",
     "ogAlt": "VILANOVA CAR, taller a Barcelona"
   },
   "brand": {
@@ -188,7 +188,7 @@
     "priceNowLabel": "Amb nosaltres",
     "priceNow": "120 €",
     "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomes: català, castellà i anglès",
       "Preparada per a Google i per als assistents d'IA",
@@ -206,6 +206,6 @@
     "pill": "Què passa amb aquesta web?",
     "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
     "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

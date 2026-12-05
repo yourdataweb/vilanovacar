@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://vilanovacar.vilanovailageltru.info/</loc>
-    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://vilanovacar.vilanovailageltru.info/"/>
-    <xhtml:link rel="alternate" hreflang="es-ES" href="https://vilanovacar.vilanovailageltru.info/es/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vilanovacar.vilanovailageltru.info/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vilanovacar.vilanovailageltru.info/"/>
-    <lastmod>2026-12-04</lastmod>
+    <loc>https://vilanova-car.vilanovailageltru.info/</loc>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://vilanova-car.vilanovailageltru.info/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://vilanova-car.vilanovailageltru.info/es/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vilanova-car.vilanovailageltru.info/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vilanova-car.vilanovailageltru.info/"/>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://vilanovacar.vilanovailageltru.info/es/</loc>
-    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://vilanovacar.vilanovailageltru.info/"/>
-    <xhtml:link rel="alternate" hreflang="es-ES" href="https://vilanovacar.vilanovailageltru.info/es/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vilanovacar.vilanovailageltru.info/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vilanovacar.vilanovailageltru.info/"/>
-    <lastmod>2026-12-04</lastmod>
+    <loc>https://vilanova-car.vilanovailageltru.info/es/</loc>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://vilanova-car.vilanovailageltru.info/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://vilanova-car.vilanovailageltru.info/es/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vilanova-car.vilanovailageltru.info/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vilanova-car.vilanovailageltru.info/"/>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vilanovacar.vilanovailageltru.info/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://vilanovacar.vilanovailageltru.info/"/>
-    <xhtml:link rel="alternate" hreflang="es-ES" href="https://vilanovacar.vilanovailageltru.info/es/"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vilanovacar.vilanovailageltru.info/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vilanovacar.vilanovailageltru.info/"/>
-    <lastmod>2026-12-04</lastmod>
+    <loc>https://vilanova-car.vilanovailageltru.info/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ca-ES" href="https://vilanova-car.vilanovailageltru.info/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://vilanova-car.vilanovailageltru.info/es/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vilanova-car.vilanovailageltru.info/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vilanova-car.vilanovailageltru.info/"/>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

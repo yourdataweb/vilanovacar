@@ -1,6 +1,6 @@
 # VILANOVA CAR
 
-> Taller a Avinguda d'Eduard Toldrà, 79, Barcelona. VILANOVA CAR, amb atenció directa i telèfon de contacte.
+> Taller a Avinguda d'Eduard Toldrà, 79, , Barcelona. VILANOVA CAR, amb atenció directa i telèfon de contacte.
 
 Taller · Vilanova i la Geltrú.
 
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://vilanovacar.vilanovailageltru.info/) — default
-- [Español](https://vilanovacar.vilanovailageltru.info/es/)
-- [English](https://vilanovacar.vilanovailageltru.info/en/)
+- [Català](https://vilanova-car.vilanovailageltru.info/) — default
+- [Español](https://vilanova-car.vilanovailageltru.info/es/)
+- [English](https://vilanova-car.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://vilanovacar.vilanovailageltru.info
-- Sitemap: https://vilanovacar.vilanovailageltru.info/sitemap.xml
+- Home: https://vilanova-car.vilanovailageltru.info
+- Sitemap: https://vilanova-car.vilanovailageltru.info/sitemap.xml

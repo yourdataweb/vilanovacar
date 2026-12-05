@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vilanovacar.vilanovailageltru.info/sitemap.xml
+Sitemap: https://vilanova-car.vilanovailageltru.info/sitemap.xml
